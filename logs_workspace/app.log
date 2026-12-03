@@ -1,0 +1,6 @@
+2026-12-02 09:00:10 | INFO | payments_api | UPI webhook received
+2026-12-02 09:01:22 | WARNING | payments_api | Gateway response took 1.8s
+2026-12-02 09:02:05 | ERROR | auth_service | JWT signature invalid
+2026-12-02 09:03:11 | CRITICAL | db_pool | Primary connection pool exhausted
+CORRUPTED ENTRY WITHOUT PIPES OR LEVEL
+2026-12-02 09:04:45 | ERROR | payments_api | Timeout from bank switch
